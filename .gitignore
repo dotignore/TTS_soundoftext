@@ -1,1 +1,9 @@
 pdf_mp3/
+
+# Python junk
+__pycache__/
+*.pyc
+
+# Logs and temp build folders (not the finished dictionary)
+*.log
+**/tmp/

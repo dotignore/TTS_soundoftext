@@ -1,0 +1,10 @@
+{
+  "_comment": "Manual pronunciation overrides. Key = original word/phrase, value = how TTS should speak it (with ё and stress ́ ).",
+  "ru": {
+    "еще": "ещё́",
+    "ее": "её"
+  },
+  "de": {
+    "verlassen fuer": "verlassen für"
+  }
+}
